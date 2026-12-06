@@ -1,0 +1,13 @@
+{
+  "name": "xiaoyu-hub",
+  "version": "1.0.0",
+  "private": true,
+  "description": "小鱼管家：QQ 机器人控制台桌面外壳",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "devDependencies": {
+    "electron": "^33.0.0"
+  }
+}

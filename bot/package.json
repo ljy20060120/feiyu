@@ -1,0 +1,52 @@
+{
+  "name": "codex-qq-bot",
+  "version": "1.2.1",
+  "private": false,
+  "description": "把 QQ 接到本机 Codex 或 Claude Code 的机器人，附中文一键安装器",
+  "type": "module",
+  "bin": {
+    "codex-qq-bot": "bin/codex-qq-bot.mjs"
+  },
+  "files": [
+    "bin/",
+    "install.sh",
+    "一键部署.command",
+    "scripts/bootstrap-environment.sh",
+    "scripts/deploy.command",
+    "scripts/install-environment.sh",
+    "scripts/install-npm.sh",
+    "scripts/ncc.command",
+    "scripts/prepare-environment.sh",
+    "scripts/termux-proot.command"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gl813788-byte/codex-qq-bot.git"
+  },
+  "homepage": "https://github.com/gl813788-byte/codex-qq-bot#readme",
+  "keywords": [
+    "codex",
+    "claude-code",
+    "qq",
+    "onebot",
+    "napcat"
+  ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "scripts": {
+    "start": "bash scripts/start-hub.sh",
+    "deploy": "bash scripts/deploy.command",
+    "ncc": "node scripts/ncc.mjs",
+    "logs": "node scripts/logs.mjs",
+    "secrets:doc": "node scripts/write-secret-doc.mjs",
+    "check": "node scripts/check.mjs",
+    "test": "node --test",
+    "test:coverage": "node --test --experimental-test-coverage",
+    "verify": "npm run check && npm test",
+    "verify:windows": "npm run check && node scripts/verify-windows.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

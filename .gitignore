@@ -1,0 +1,32 @@
+# ===== 依赖 =====
+node_modules/
+
+# ===== 运行时数据（含聊天记录、记忆、人设，绝不上传）=====
+bot/data/
+!bot/data/.gitkeep
+bot/runtime/
+bot/workspaces/
+bot/logs/
+logs/
+
+# ===== 密钥与本地配置 =====
+bot/config/local.env
+bot/config/local.*.plist
+.env
+.env.*
+
+# ===== 日志与临时文件 =====
+*.log
+*.pid
+*.tmp
+
+# ===== 个人内容 =====
+diary.json
+备份/
+日记/
+media/
+
+# ===== 系统文件 =====
+.DS_Store
+Thumbs.db
+desktop.ini

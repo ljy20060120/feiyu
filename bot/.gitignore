@@ -1,0 +1,60 @@
+# macOS
+.DS_Store
+
+# Node / local environment
+node_modules/
+.env
+.env.*
+config/local.env
+
+# Build outputs and local downloads
+build/
+downloads/
+backups/
+apps/
+vendor/
+output/
+.playwright-cli/
+workspaces/codex-cli/
+
+# Runtime output
+runtime/
+!runtime/
+runtime/*
+!runtime/logs/
+!runtime/replies/
+runtime/logs/*
+runtime/replies/*
+!runtime/logs/.gitkeep
+!runtime/replies/.gitkeep
+tmp/
+
+# Logs and pid files
+*.log
+*.pid
+
+# Local state
+data/settings.json
+data/qq-memory.json
+data/qq-personas.json
+data/qq-self-persona.json
+data/qq-public-memory.json
+data/qq-knowledge-base.json
+data/qq-conversation-memory.json
+data/qq-requests.json
+data/qq-sticker-inventory.json
+data/qq-sticker-labels.json
+data/qq-stickers/
+data/qq-codex-sessions.json
+data/qq-bot-life.json
+data/qq-bot-personality.json
+data/qq-bot-drawings/
+data/qq-human-actions.json
+data/qq-memory-images/
+data/semantic-memory.sqlite*
+data/keep-awake.pid
+data/previous-brightness.txt
+modules/system-control/bin/
+config/local.codexremotecontact.chat-hub.plist
+config/local.gpt-qq-bot.chat-hub.plist
+/guild*.db*
